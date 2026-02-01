@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 2 Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>Experiment 2</h2>
+    <div class="nav-links">
+        <button class="active" data-exp="exp1">Experiment 2.1</button>
+        <button data-exp="exp2">Experiment 2.2</button>
+        <button data-exp="exp3">Experiment 2.3</button>
+    </div>
+</div>
+
+<!-- WHITE AREA -->
+<div class="display-area">
+
+    <div id="exp1" class="experiment">
+        <h2>Word Counter</h2>
+    </div>
+
+    <div id="exp2" class="experiment hidden">
+        <h2>Dynamic Product Filter</h2>
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+            <option value="books">Books</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="low">Below ₹1000</option>
+            <option value="mid">₹1000 – ₹5000</option>
+            <option value="high">Above ₹5000</option>
+        </select>
+
+        <div id="productContainer"></div>
+    </div>
+
+    <div id="exp3" class="experiment hidden">
+        <h2>SVG Drawing Tool</h2>
+
+        <input type="color" id="colorPicker">
+        <button id="undoBtn">Undo</button>
+
+        <svg id="canvas" width="100%" height="200"></svg>
+    </div>
+
+</div>
+
+<!-- WORD COUNTER STRIP -->
+<div class="counter-strip">
+    <h2>Word Counter</h2>
+    <textarea id="textArea" maxlength="150"
+        placeholder="Type here..."></textarea>
+    <p id="counter">0 / 150 Words</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

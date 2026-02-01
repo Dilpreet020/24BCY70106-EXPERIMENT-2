@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1f2d3d;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.nav-links button {
+    margin-left: 10px;
+    background: #34495e;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.nav-links button.active {
+    background: #1abc9c;
+}
+
+/* DISPLAY */
+.display-area {
+    background: white;
+    color: black;
+    padding: 20px;
+    height: 250px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* WORD COUNTER */
+.counter-strip {
+    background: black;
+    padding: 20px;
+    text-align: center;
+}
+
+textarea {
+    width: 90%;
+    height: 50px;
+}
+
+/* PRODUCTS */
+#productContainer div {
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    padding: 8px;
+}
+
+/* SVG */
+svg {
+    border: 1px solid black;
+    margin-top: 10px;
+}
